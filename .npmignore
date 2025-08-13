@@ -1,0 +1,10 @@
+node_modules
+src/**/*.spec.ts
+src/**/*.test.ts
+test
+examples
+tsconfig.json
+tsup.config.ts
+.eslintrc.*
+.prettier*
+.vscode
